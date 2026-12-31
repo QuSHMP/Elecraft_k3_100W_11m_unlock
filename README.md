@@ -1,6 +1,6 @@
 # K3: 100 W on 27 MHz
 
-Edit one line in each of the two MCU files (05.67 and 05.67b) for 100 watts on 27 MHz 
+Edit one line in each of the two MCU files (05.67 and 05.67b) for 100 watts on 27 MHz. 
 Verified on a K3
 
 **hmcu0567.hex, line 4115**
