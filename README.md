@@ -27,9 +27,11 @@ changes.
 
 ## Run it
 
-Put the modified files in the K3 Utility firmware folder, hmcu0567 and hmcu0567b.
+Put the modified files `hmcu0567 and hmcu0567b`
+in the K3 Utility firmware folder.
 
-Load the edited files with K3 Utility as a normal MCU update.
+Load the edited files with K3 Utility as a 
+normal MCU update.
 
 To go back, load the unmodified files. 
 
