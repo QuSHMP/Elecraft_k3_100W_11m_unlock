@@ -27,8 +27,10 @@ changes.
 
 ## Run it
 
+Put the modified files in the K3 Utility firmware folder, hmcu0567 and hmcu0567b
 Load the edited files with K3 Utility as a normal MCU update. To go back, load
-the unmodified files. Tested: full power on 27 MHz.
+the unmodified files. 
+
 
 ## Warning
 
