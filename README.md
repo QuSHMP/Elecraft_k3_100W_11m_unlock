@@ -19,9 +19,10 @@ patched :100100001BE0010119D007D0DF50180815E21C0EC2
 
 ## Why 100 W
 
-On 25–28 MHz the stock firmware limits you to 12 W by showind `BND_END`. The two edited bytes
+On 25–28 MHz the stock firmware limits you to 12 W by showing `BND_END`. The two edited bytes
 (`DF BD` → `19 D0`) replace the check that enforces this with a direct jump, so
-`BND_END` is never applied with power settings >12 W @25-27999. The power hardware is untouched. The K3 then gives
+`BND_END` is never applied with power
+settings >12 W @ 25-27999 MHz. The power hardware is untouched. The K3 then gives
 its normal maximum: 100 W with the KPA3 board fitted. Nothing else in the file
 changes.
 
